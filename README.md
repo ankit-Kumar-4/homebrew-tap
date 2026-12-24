@@ -10,7 +10,7 @@ Installs cleanly into `/Applications/ScreenSlayer.app` and **preserves Accessibi
 
 ```bash
 # Install
-brew install --cask ankit-Kumar-4/screenslayer/screenslayer
+brew install --cask ankit-Kumar-4/tap/screenslayer
 
 # Update anytime
 brew update && brew upgrade --cask screenslayer
@@ -20,7 +20,7 @@ brew update && brew upgrade --cask screenslayer
 
 ### Option 2: Direct Download (`.dmg`)
 
-1. Download the latest `ScreenSlayer-<version>.dmg` from [Releases](https://github.com/ankit-Kumar-4/homebrew-screenslayer/releases).
+1. Download the latest `ScreenSlayer-<version>.dmg` from [Releases](https://github.com/ankit-Kumar-4/homebrew-tap/releases).
 2. Open the `.dmg` and drag **ScreenSlayer.app** into **Applications**.
 3. On first launch, if macOS displays an unverified-developer prompt, open **System Settings → Privacy & Security** and click **Open Anyway**.
 4. To update later, replace `/Applications/ScreenSlayer.app` with the new version.

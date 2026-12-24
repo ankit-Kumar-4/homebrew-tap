@@ -2,10 +2,10 @@ cask "screenslayer" do
   version "1.0.0"
   sha256 "27aff469eb39773dc8915c75e94211d2cee873270ddfd7ae68e596ad774db131"
 
-  url "https://github.com/ankit-Kumar-4/homebrew-screenslayer/releases/download/v#{version}/ScreenSlayer-#{version}.zip"
+  url "https://github.com/ankit-Kumar-4/homebrew-tap/releases/download/v#{version}/ScreenSlayer-#{version}.zip"
   name "ScreenSlayer"
   desc "Native macOS desktop companion featuring Tanjiro Kamado with Water Breathing FX and app/UI climbing"
-  homepage "https://github.com/ankit-Kumar-4/homebrew-screenslayer"
+  homepage "https://github.com/ankit-Kumar-4/homebrew-tap"
 
   depends_on macos: ">= :sonoma"
 
