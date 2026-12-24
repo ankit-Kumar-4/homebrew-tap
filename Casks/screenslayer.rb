@@ -1,6 +1,6 @@
 cask "screenslayer" do
-  version "1.0.0"
-  sha256 "27aff469eb39773dc8915c75e94211d2cee873270ddfd7ae68e596ad774db131"
+  version "1.1.0"
+  sha256 "6aff47773e0f0b43d0221a36ad1da930232e7543dffcc9bf29903be6249214da"
 
   url "https://github.com/ankit-Kumar-4/homebrew-tap/releases/download/v#{version}/ScreenSlayer-#{version}.zip"
   name "ScreenSlayer"
@@ -21,9 +21,11 @@ cask "screenslayer" do
     On first launch (if macOS displays an unverified-developer warning), open:
       System Settings → Privacy & Security → Open Anyway
 
-    For Gravity Mode climbing on side panels, chat boxes, menus, and notifications,
-    grant Accessibility permission once in:
-      System Settings → Privacy & Security → Accessibility → ScreenSlayer
-    Future signed updates keep this permission automatically.
+    For Gravity Mode UI climbing across every clear human-visible boundary:
+      • Visual Boundary Detection (recommended, in-memory only — never recorded):
+        System Settings → Privacy & Security → Screen Recording → ScreenSlayer
+      • Accessibility (optional — OS menus, notifications & semantic labels):
+        System Settings → Privacy & Security → Accessibility → ScreenSlayer
+    Future signed updates keep these permissions automatically.
   EOS
 end
