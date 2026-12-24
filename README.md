@@ -10,11 +10,13 @@ Installs cleanly into `/Applications/ScreenSlayer.app` and **preserves Accessibi
 
 ```bash
 # Install
-brew install --cask --no-quarantine ankit-Kumar-4/screenslayer/screenslayer
+brew install --cask ankit-Kumar-4/screenslayer/screenslayer
 
 # Update anytime
-brew update && brew upgrade --cask --no-quarantine screenslayer
+brew update && brew upgrade --cask screenslayer
 ```
+
+*(Because ScreenSlayer is distributed free without Apple notarization, if macOS shows an unverified-developer warning on launch, allow it in **System Settings → Privacy & Security → Open Anyway**.)*
 
 ### Option 2: Direct Download (`.dmg`)
 

@@ -18,9 +18,8 @@ cask "screenslayer" do
 
   caveats <<~EOS
     ScreenSlayer is distributed as a free app without Apple notarization.
-    To avoid macOS Gatekeeper prompts on install and updates, use:
-      brew install --cask --no-quarantine ankit-Kumar-4/screenslayer/screenslayer
-      brew upgrade --cask --no-quarantine screenslayer
+    On first launch (if macOS displays an unverified-developer warning), open:
+      System Settings → Privacy & Security → Open Anyway
 
     For Gravity Mode climbing on side panels, chat boxes, menus, and notifications,
     grant Accessibility permission once in:
