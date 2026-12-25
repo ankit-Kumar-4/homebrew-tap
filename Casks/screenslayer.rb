@@ -1,6 +1,6 @@
 cask "screenslayer" do
-  version "1.1.4"
-  sha256 "b1073b15b72a05350273a8069cdefe0e795071fdc9dbed3d40cce8ae91f3bd7c"
+  version "1.1.5"
+  sha256 "a9eec854e21f67f68840a7b7cf2758da587cee919896c96299837529345bddf2"
 
   url "https://github.com/ankit-Kumar-4/homebrew-tap/releases/download/v#{version}/ScreenSlayer-#{version}.zip"
   name "ScreenSlayer"
